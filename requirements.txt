@@ -1,0 +1,7 @@
+sudo apt update
+sudo apt install -y \
+python3 python3-pip \
+iptables wireguard tor \
+macchanger net-tools \
+iproute2 tc fq-codel \
+conntrack nftables

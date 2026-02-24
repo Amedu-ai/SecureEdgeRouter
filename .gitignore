@@ -1,0 +1,26 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment secrets
+.env
+.env.*
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Logs and runtime artifacts
+*.log
+logs/
+models/
+
+# Deployment script
+push_to_github.sh
+
+# OS metadata
+.DS_Store
+Thumbs.db
